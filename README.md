@@ -20,6 +20,8 @@ It is a **seatbelt and a paper trail** — not a compliance certificate.
 
 > ⚠️ **Read this first.** Compliance Ops is **not legal advice**, and it does **not** make a Claude consumer subscription (Pro / Max / Team) able to process protected health information without breaking HIPAA. Those plans are excluded from Anthropic's Business Associate Agreement, and no skill changes that. What Compliance Ops does is help you **build with the right compliance principles and frameworks in mind**, and keep protected data out of the AI's path. Your compliance officer or counsel makes the final call.
 
+**Want your compliance built and running?** Join [CC Strategic AI +](https://www.skool.com/cc-strategic-ai-plus/about): my 27-day Claude Code mastery program with a 1-click install setup file, and you work with us to land your first AI client in 90 days, or your money back.
+
 Step-by-step guide and setup walkthrough: [Compliance Ops guide on charlieautomates.com](https://charlieautomates.com/free-resources/#compliance-ops)
 
 ---
